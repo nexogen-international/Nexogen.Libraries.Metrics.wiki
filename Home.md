@@ -18,13 +18,10 @@
 - [`ILabelledHistogramBuilder`](Nexogen.Libraries.Metrics#ilabelledhistogrambuilder)
 - [`IMetrics`](Nexogen.Libraries.Metrics#imetrics)
 
-## [Nexogen.Libraries.Metrics](Nexogen.Libraries.Metrics)
-
-- [`BucketExtensions`](Nexogen.Libraries.Metrics#bucketextensions)
-
 ## [Nexogen.Libraries.Metrics.Extensions](Nexogen.Libraries.Metrics.Extensions)
 
 - [`MetricsExtensions`](Nexogen.Libraries.Metrics.Extensions#metricsextensions)
+- [`BucketExtensions`](Nexogen.Libraries.Metrics.Extensions#bucketextensions)
 
 ## [Nexogen.Libraries.Metrics.Prometheus](Nexogen.Libraries.Metrics.Prometheus)
 
