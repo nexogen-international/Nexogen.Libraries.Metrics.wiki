@@ -26,3 +26,25 @@
 
 - [`MetricsExtensions`](Nexogen.Libraries.Metrics.Extensions#metricsextensions)
 
+## [Nexogen.Libraries.Metrics.Prometheus](Nexogen.Libraries.Metrics.Prometheus)
+
+- [`AtomicDouble`](Nexogen.Libraries.Metrics.Prometheus#atomicdouble)
+- [`CoreclrExporter`](Nexogen.Libraries.Metrics.Prometheus#coreclrexporter)
+- [`CounterBuilder`](Nexogen.Libraries.Metrics.Prometheus#counterbuilder)
+- [`ExposeOptions`](Nexogen.Libraries.Metrics.Prometheus#exposeoptions)
+- [`GaugeBuilder`](Nexogen.Libraries.Metrics.Prometheus#gaugebuilder)
+- [`Histogram`](Nexogen.Libraries.Metrics.Prometheus#histogram)
+- [`HistogramBuilder`](Nexogen.Libraries.Metrics.Prometheus#histogrambuilder)
+- [`IExposable`](Nexogen.Libraries.Metrics.Prometheus#iexposable)
+- [`IPrometheusExposable`](Nexogen.Libraries.Metrics.Prometheus#iprometheusexposable)
+- [`LabelledCounter`](Nexogen.Libraries.Metrics.Prometheus#labelledcounter)
+- [`LabelledCounterBuilder`](Nexogen.Libraries.Metrics.Prometheus#labelledcounterbuilder)
+- [`LabelledGauge`](Nexogen.Libraries.Metrics.Prometheus#labelledgauge)
+- [`LabelledGaugeBuilder`](Nexogen.Libraries.Metrics.Prometheus#labelledgaugebuilder)
+- [`LabelledHistogram`](Nexogen.Libraries.Metrics.Prometheus#labelledhistogram)
+- [`LabelledHistogramBuilder`](Nexogen.Libraries.Metrics.Prometheus#labelledhistogrambuilder)
+- [`PrometheusConventions`](Nexogen.Libraries.Metrics.Prometheus#prometheusconventions)
+- [`PrometheusMetrics`](Nexogen.Libraries.Metrics.Prometheus#prometheusmetrics)
+- [`PrometheusRegistry`](Nexogen.Libraries.Metrics.Prometheus#prometheusregistry)
+- [`StringArrayComparer`](Nexogen.Libraries.Metrics.Prometheus#stringarraycomparer)
+
